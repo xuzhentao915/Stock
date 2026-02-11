@@ -50,6 +50,3 @@
 - **语义色**：上涨 `#67C23A` / 下跌 `#F56C6C`
 - **字体**：数字部分优先使用 `DIN Alternate`
 - **交互**：所有卡片具备 12px-16px 圆角及悬浮提升效果 (Hover Lift)
-
----
-*Created by Gemini CLI*
